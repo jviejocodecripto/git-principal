@@ -1,3 +1,4 @@
-LISTA DE NOMBRE
+LISTA DE NOMBRES
 =================
-Jose Viejo Huerta
+1. Jose Viejo Huerta (España)
+2. Edison Salinas Camacho (Colombia)
