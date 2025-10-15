@@ -1,4 +1,4 @@
-LISTA DE NOMBRES
-=================
-Jose Viejo Huerta
-Waldemar Szemat
+LISTA DE NOMBRES  
+---
+Jose Viejo Huerta  
+Waldemar Szemat  
