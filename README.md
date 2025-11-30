@@ -1,3 +1,6 @@
-LISTA DE NOMBRE
-=================
+# LISTA DE NOMBRE
+
 Jose Viejo Huerta
+
+Gabriela Garay Zavalia
+
